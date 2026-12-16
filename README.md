@@ -1,5 +1,12 @@
 # Real-Time Indoor Environmental Comfort Classification Using Embedded Machine Learning with an RBF-SVM on STM32
 
+## Project Picture 
+<img width="3893" height="2389" alt="Disco_Board_Project_Demostration_Pic_1" src="https://github.com/user-attachments/assets/665f0a1f-119c-4576-a537-7146b8d23002" />
+
+<img width="1712" height="995" alt="Disco_Board_Project_Demostration_Pic_2" src="https://github.com/user-attachments/assets/3063951a-4ad2-425b-b6ca-d0e5671dcd16" />
+
+
+
 ## Project Overview
 
 This project presents an embedded machine learning system for real-time indoor environmental comfort classification using an STM32 microcontroller. It uses a **Radial Basis Function Support Vector Machine (RBF-SVM)** to classify indoor environmental conditions based on temperature and light intensity measurements.
